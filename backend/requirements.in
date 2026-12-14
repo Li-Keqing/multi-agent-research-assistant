@@ -1,0 +1,10 @@
+fastapi
+anyio
+uvicorn
+httpx
+pydantic-settings
+pypdf
+pytest
+
+langchain
+langchain-openai

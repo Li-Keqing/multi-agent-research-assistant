@@ -1,0 +1,34 @@
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.db
+*.db-*
+*.pdf
+data/papers/*
+!data/papers/.gitkeep
+data/papers-100/
+data/runtime/*
+!data/runtime/.gitkeep
+
+# Frontend
+node_modules/
+dist/
+*.local
+.DS_Store
+
+# Local development tools
+.tools/
+
+# Local acceptance records may contain paper excerpts
+data/manual-test-results/
+data/test-corpus/
+
+.history/
+.review-*/
+.env.*
+!.env.example
+instance/
